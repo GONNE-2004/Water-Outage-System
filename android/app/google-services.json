@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "129452346457",
+    "project_id": "hachathon-watertracker",
+    "storage_bucket": "hachathon-watertracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129452346457:android:615b39216740d12120b548",
+        "android_client_info": {
+          "package_name": "com.example.water_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOi2Yt4BhMhj6DQQJlX39AjqkNPnPg5WE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129452346457:android:bed3b3ae2484666020b548",
+        "android_client_info": {
+          "package_name": "com.example.water_tracker_final"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOi2Yt4BhMhj6DQQJlX39AjqkNPnPg5WE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
