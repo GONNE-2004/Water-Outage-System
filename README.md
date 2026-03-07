@@ -1,30 +1,90 @@
-# 💧 Kigali Water Tracker
+# Water Outage Community Tracker
 
-**Theme:** Build Things People Need  
-**Project Type:** Community Infrastructure Monitoring
+A simple community-powered system for detecting water outages using real-time location reports from nearby users.
 
-### 🚀 The Problem
-Kigali's water infrastructure often suffers from unverified outage reports, leading to slow response times and citizen frustration.
+Built as a **hackathon prototype** to demonstrate how crowdsourced reporting can help identify water service interruptions quickly.
 
-### 🧠 The Solution: Consensus Engine
-This app doesn't just track data; it verifies it. We implemented a **Double-Consensus Protocol**:
-* **Verification:** An area only turns **RED** once 2 unique users at that location report a dry tap.
-* **Restoration:** The status only returns to **BLUE** when 2 unique users confirm the water is back.
+________________________________________________________________________________________________________________________
 
-### 🛠️ Technical Stack
-* **Flutter & Dart**: For a cross-platform mobile experience.
-* **Firebase Firestore**: Real-time cloud database for instant community updates.
-* **Geolocator**: High-accuracy GPS verification to prevent "fake" reports.
-* **NDK 27 & Gradle 8.9**: Hardened for modern Android performance.
+## Problem
 
-### 👥 Demo Users
-To test the consensus logic, use the in-app menu to switch between:
-* User A, User B, User C, and User D.
+Unexpected water outages are common in many communities. Residents often cannot tell whether:
 
-### How to run
--The project uses phone as an emulator
--Enable usb debugging in developer option and the usb setting has be on transferring files
--Then use ""flutter run"" which indirectly download the app in your phone but you have to enable and allow location access to use the app features or it won't work
+* the issue is only in their home
+* the entire neighborhood is affected
+* water service has already been restored nearby
 
-### Constraint
--The project uses longtitude and latitiude to determine location
+Utilities also lack fast, localized feedback from citizens experiencing outages.
+
+________________________________________________________________________________________________________________________
+
+## Solution
+
+Water Outage Community Tracker allows users to report water outages directly from their device.
+The app collects location-based reports and uses community verification to confirm whether a water outage is occurring.
+
+________________________________________________________________________________________________________________________
+
+## How It Works
+
+1. The app retrieves the user's **location (latitude and longitude)**.
+2. A user presses **"Report Dry Tap"** if there is no water.
+3. The report is saved to **Firebase Firestore**.
+4. When **two nearby users report no water**, the system confirms an outage.
+5. The interface changes to **red** to indicate a confirmed outage.
+6. When water returns, users press **"Water Is Back"**.
+7. When **two users confirm restoration**, the system resets and the interface returns to **normal**.
+
+________________________________________________________________________________________________________________________
+
+## Features
+
+* Location-based water outage reporting
+* Community verification system
+* Real-time updates using Firebase
+* Simple visual indicators for outage status
+* Cross-platform Flutter application
+
+________________________________________________________________________________________________________________________
+
+## Technology Stack
+
+* **Flutter**
+* **Firebase Firestore**
+* **Geolocation services**
+* **OpenStreetMap / Flutter Map**
+
+________________________________________________________________________________________________________________________
+
+## Verification Logic
+
+2 users report NO WATER → outage confirmed
+2 users report WATER BACK → water restored
+
+________________________________________________________________________________________________________________________
+
+## Running the Project
+
+Install dependencies:
+
+flutter pub get
+
+Run in browser:
+
+flutter run -d chrome
+
+________________________________________________________________________________________________________________________
+
+## Project Status
+
+This is a **hackathon prototype** intended to demonstrate the concept of community-based infrastructure monitoring.
+
+________________________________________________________________________________________________________________________
+
+## Future Improvements
+
+* user authentication
+* spam protection
+* smarter location clustering
+* outage heatmaps
+* dashboards for water utilities
